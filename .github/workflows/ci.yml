@@ -40,10 +40,6 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      # tests/integration/collab-yjs-server.test.ts imports websocket/src,
-      # which needs the websocket package's own dependencies (ws).
-      - run: npm ci
-        working-directory: websocket
       - run: npx tsc --noEmit --pretty false
 
   test:
@@ -56,10 +52,6 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      # tests/integration/collab-yjs-server.test.ts imports websocket/src,
-      # which needs the websocket package's own dependencies (ws).
-      - run: npm ci
-        working-directory: websocket
       - run: npm test
 
   prisma:
