@@ -45,7 +45,7 @@
 
 ## 프로젝트 컨텍스트
 
-- **PaperForge**: Next.js 15 + Prisma 7 + BullMQ + MinIO + Redis 의 Overleaf-style LaTeX 웹 에디터, 자체 호스팅 가능
+- **PaperForge**: Next.js 16 + Prisma 7 + BullMQ + MinIO + Redis 의 Overleaf-style LaTeX 웹 에디터, 자체 호스팅 가능
 - **Version**: v23.0.0 / `main` branch
 - **배포**: Vercel (Redis/MinIO 없으면 fallback 동작 — 로컬 pdflatex, DB 저장)
 - **Spec**: `docs/superpowers/specs/2026-03-18-paperforge-design.md`

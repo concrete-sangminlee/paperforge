@@ -209,7 +209,7 @@
               ┌───────────┘      │      └───────────┐
               ▼                  ▼                  ▼
      ┌────────────────┐ ┌──────────────┐ ┌──────────────────┐
-     │   Next.js 14   │ │  WebSocket   │ │   Compilation    │
+     │   Next.js 16   │ │  WebSocket   │ │   Compilation    │
      │  Frontend +    │ │   Server     │ │     Workers      │
      │  API Routes    │ │  (Yjs CRDT)  │ │  (BullMQ +       │
      │  + NextAuth.js │ │  + y-redis   │ │   TeX Live)      │
@@ -239,7 +239,7 @@
 
 | Layer | Technology | Purpose |
 |:---:|:---|:---|
-| <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="16" height="16" /> | **Next.js 14** (App Router) | Full-stack framework with SSR/CSR |
+| <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="16" height="16" /> | **Next.js 16** (App Router) | Full-stack framework with SSR/CSR |
 | <img src="https://cdn.simpleicons.org/typescript/3178C6" width="16" height="16" /> | **TypeScript** | Type-safe codebase |
 | <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="16" height="16" /> | **TailwindCSS** + **shadcn/ui** | Styling + component library |
 | <img src="https://cdn.simpleicons.org/codemirror/D30707" width="16" height="16" /> | **CodeMirror 6** | LaTeX editor engine |
