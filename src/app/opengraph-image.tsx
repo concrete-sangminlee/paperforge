@@ -1,6 +1,7 @@
 import { ImageResponse } from 'next/og';
 
-export const runtime = 'edge';
+// Drawn on request on Node.js: as an Edge function it comes close to Vercel's 1 MB limit.
+export const dynamic = 'force-dynamic';
 export const alt = 'PaperForge - Open-Source Collaborative LaTeX Editor';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
